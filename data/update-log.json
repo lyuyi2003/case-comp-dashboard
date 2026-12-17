@@ -534,6 +534,157 @@
         }
       ],
       "rejected": []
+    },
+    {
+      "run_time": "2026-12-17T08:09:17+08:00",
+      "records_checked": 35,
+      "searches_run": 10,
+      "new_competitions": [],
+      "fields_changed": [
+        {
+          "id": "b-corp-case",
+          "field": "edition",
+          "old_value": "2026",
+          "new_value": "2027"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "date_status",
+          "old_value": "expected",
+          "new_value": "confirmed"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "registration_opens",
+          "old_value": "2026-01-07",
+          "new_value": "2027-01-04"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "registration_deadline",
+          "old_value": "2026-02-22",
+          "new_value": "2027-02-05"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "case_release",
+          "old_value": "2026-02-23",
+          "new_value": "2027-02-15"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "submission_deadline",
+          "old_value": "2026-03-09",
+          "new_value": "2027-03-01"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "finals",
+          "old_value": "2026-03-27",
+          "new_value": "2027-04-02"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "notes",
+          "old_value": "Prize catch: cash goes only to teams whose members are US tax residents, so you would get recognition but no money. The page also gives conflicting prize amounts: the FAQ figures are used. 2026 was the first edition, with no 2027 edition announced.",
+          "new_value": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released."
+        },
+        {
+          "id": "accenture-uic",
+          "field": "edition",
+          "old_value": "2026",
+          "new_value": "2027"
+        },
+        {
+          "id": "accenture-uic",
+          "field": "date_status",
+          "old_value": "expected",
+          "new_value": "confirmed"
+        },
+        {
+          "id": "accenture-uic",
+          "field": "registration_deadline",
+          "old_value": "2025-12-05",
+          "new_value": "2026-11-06"
+        },
+        {
+          "id": "accenture-uic",
+          "field": "case_release",
+          "old_value": "2026-01-12",
+          "new_value": null
+        },
+        {
+          "id": "accenture-uic",
+          "field": "finals",
+          "old_value": "2026-01-23",
+          "new_value": null
+        },
+        {
+          "id": "accenture-uic",
+          "field": "notes",
+          "old_value": "The application has two steps: interest form by 5 Dec 2025, then a written response on AI and data by 14 Dec 2025 (both 6pm). Date conflict settled: the NUS page shows an event date of 10 Dec 2025, but Accenture's own page says the challenge is held around January each year over two weeks, which matches the SUSS report of 12–23 Jan 2026. The exact January dates still rest on the SUSS report. NUS CFG blocks automated visits, so its page was read through a search index. Open it once in your browser to confirm.",
+          "new_value": "The NUS listing for the 2027 edition (seen only in a search result) says the interest form was due 6 Nov 2026, with written answers to two AI questions due 13 Nov 2026, so sign-up appears to be closed. The case runs over about two weeks, but the 2027 case and final dates are not stated in what was seen. NUS CFG blocks automated visits, so this was read through a search index. Open it once in your browser to confirm."
+        },
+        {
+          "id": "accenture-uic",
+          "field": "status",
+          "old_value": "unconfirmed",
+          "new_value": "closed"
+        },
+        {
+          "id": "b-corp-case",
+          "field": "status",
+          "old_value": "unconfirmed",
+          "new_value": "not-yet-open"
+        }
+      ],
+      "fetch_errors": [
+        {
+          "id": "ungptable-b2b",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "pwc-sea-consulting",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "infineon-scc",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "jpm-pb-challenge",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "ey-nextgen-women",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "nus-ccg",
+          "error": "The site refused automated visitors"
+        },
+        {
+          "id": "ungptable-esg",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "apecs-vccc",
+          "error": "The site refused automated visitors"
+        },
+        {
+          "id": "ubs-finance-challenge",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "McKinsey students",
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "id": "Oliver Wyman Asia Pacific",
+          "error": "HTTP 404"
+        }
+      ],
+      "rejected": []
     }
   ]
 }

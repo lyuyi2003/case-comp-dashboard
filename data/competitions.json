@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T08:09:13+08:00",
+  "generated_at": "2026-12-17T08:09:17+08:00",
   "competitions": [
     {
       "id": "accenture-uic",
@@ -21,18 +21,18 @@
       "eligible_for_me": "check",
       "eligibility_reason": "All teammates must be from the same university; Eligibility is not clearly stated",
       "prizes": "Prizes for the top 3 teams and a chance of a role with Accenture Singapore (amounts not stated)",
-      "edition": "2026",
-      "date_status": "expected",
+      "edition": "2027",
+      "date_status": "confirmed",
       "registration_opens": null,
-      "registration_deadline": "2025-12-05",
-      "case_release": "2026-01-12",
+      "registration_deadline": "2026-11-06",
+      "case_release": null,
       "submission_deadline": null,
-      "finals": "2026-01-23",
+      "finals": null,
       "sem2_relevance": "registers-before-sem2",
       "sem2_manual": null,
       "sem2_manual_reason": null,
       "organiser_says_open": false,
-      "status": "unconfirmed",
+      "status": "closed",
       "official_url": "https://www.accenture.com/sg-en/careers/life-at-accenture/internships-students",
       "source_urls": [
         {
@@ -70,14 +70,25 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
+        },
+        {
+          "url": "https://nus.edu.sg/cfg/events/details/4502",
+          "used_for": "2027 sign-up deadline",
+          "fields": [
+            "edition",
+            "registration_deadline"
+          ],
+          "source_type": "university",
+          "method": "search-index",
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
-      "notes": "The application has two steps: interest form by 5 Dec 2025, then a written response on AI and data by 14 Dec 2025 (both 6pm). Date conflict settled: the NUS page shows an event date of 10 Dec 2025, but Accenture's own page says the challenge is held around January each year over two weeks, which matches the SUSS report of 12–23 Jan 2026. The exact January dates still rest on the SUSS report. NUS CFG blocks automated visits, so its page was read through a search index. Open it once in your browser to confirm.",
+      "notes": "The NUS listing for the 2027 edition (seen only in a search result) says the interest form was due 6 Nov 2026, with written answers to two AI questions due 13 Nov 2026, so sign-up appears to be closed. The case runs over about two weeks, but the 2027 case and final dates are not stated in what was seen. NUS CFG blocks automated visits, so this was read through a search index. Open it once in your browser to confirm.",
       "history": [
         {
           "timestamp": "2026-11-01T23:16:50+08:00",
@@ -96,6 +107,48 @@
           "field": "notes",
           "old_value": "The application has two steps: interest form by 5 Dec 2025, then a written response on AI and data by 14 Dec 2025 (both 6pm). Conflict: the NUS page shows an event date of 10 Dec 2025, while a SUSS report says the challenge ran 12–23 Jan 2026. The January window is kept because it matches your lead and fits the rest of the timeline, but it rests on the SUSS report alone. NUS CFG blocks automated visits, so this was read through a search index, not the page itself. Open the page once in your browser to confirm.",
           "new_value": "The application has two steps: interest form by 5 Dec 2025, then a written response on AI and data by 14 Dec 2025 (both 6pm). Date conflict settled: the NUS page shows an event date of 10 Dec 2025, but Accenture's own page says the challenge is held around January each year over two weeks, which matches the SUSS report of 12–23 Jan 2026. The exact January dates still rest on the SUSS report. NUS CFG blocks automated visits, so its page was read through a search index. Open it once in your browser to confirm."
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "edition",
+          "old_value": "2026",
+          "new_value": "2027"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "date_status",
+          "old_value": "expected",
+          "new_value": "confirmed"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "registration_deadline",
+          "old_value": "2025-12-05",
+          "new_value": "2026-11-06"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "case_release",
+          "old_value": "2026-01-12",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "finals",
+          "old_value": "2026-01-23",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "notes",
+          "old_value": "The application has two steps: interest form by 5 Dec 2025, then a written response on AI and data by 14 Dec 2025 (both 6pm). Date conflict settled: the NUS page shows an event date of 10 Dec 2025, but Accenture's own page says the challenge is held around January each year over two weeks, which matches the SUSS report of 12–23 Jan 2026. The exact January dates still rest on the SUSS report. NUS CFG blocks automated visits, so its page was read through a search index. Open it once in your browser to confirm.",
+          "new_value": "The NUS listing for the 2027 edition (seen only in a search result) says the interest form was due 6 Nov 2026, with written answers to two AI questions due 13 Nov 2026, so sign-up appears to be closed. The case runs over about two weeks, but the 2027 case and final dates are not stated in what was seen. NUS CFG blocks automated visits, so this was read through a search index. Open it once in your browser to confirm."
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "status",
+          "old_value": "unconfirmed",
+          "new_value": "closed"
         }
       ]
     },
@@ -140,7 +193,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         },
         {
           "url": "https://brandstorm2026.loreal.com/en",
@@ -154,7 +207,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/03ed196db28a8f6d3d9768eb5f61ac59",
@@ -167,7 +220,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -227,10 +280,10 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -279,10 +332,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -336,10 +389,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -390,10 +443,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -444,10 +497,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -494,7 +547,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/04/10-April-2026-Support-top-teams-from-SGFIN-Singlife-case-competition.pdf",
@@ -505,7 +558,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         },
         {
           "url": "https://sgfin.nus.edu.sg/?p=11796",
@@ -518,7 +571,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -577,10 +630,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -738,7 +791,7 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         },
         {
           "url": "https://www.ntu.edu.sg/cas/programmes/african-challenge-business-case-competition",
@@ -748,10 +801,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -817,7 +870,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/02/27-Feb-2026-CDL-GCNS-updated.pdf",
@@ -830,10 +883,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -927,10 +980,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -984,10 +1037,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1042,10 +1095,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1068,18 +1121,18 @@
       "eligible_for_me": "yes",
       "eligibility_reason": "No restrictions that apply to you",
       "prizes": "US$500 / US$200 / US$100 (cash only for US tax residents)",
-      "edition": "2026",
-      "date_status": "expected",
-      "registration_opens": "2026-01-07",
-      "registration_deadline": "2026-02-22",
-      "case_release": "2026-02-23",
-      "submission_deadline": "2026-03-09",
-      "finals": "2026-03-27",
+      "edition": "2027",
+      "date_status": "confirmed",
+      "registration_opens": "2027-01-04",
+      "registration_deadline": "2027-02-05",
+      "case_release": "2027-02-15",
+      "submission_deadline": "2027-03-01",
+      "finals": "2027-04-02",
       "sem2_relevance": "in-sem2",
       "sem2_manual": null,
       "sem2_manual_reason": null,
       "organiser_says_open": false,
-      "status": "unconfirmed",
+      "status": "not-yet-open",
       "official_url": "https://bacademics.org/event-registration/b-corp-case-competition/",
       "source_urls": [
         {
@@ -1100,15 +1153,87 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
+        },
+        {
+          "url": "https://bacademics.org/event-registration/b-corp-case-competition-2027/",
+          "used_for": "2027 key dates, eligibility, team size and prize rules",
+          "fields": [
+            "edition",
+            "registration_opens",
+            "registration_deadline",
+            "case_release",
+            "submission_deadline",
+            "finals",
+            "team_size",
+            "prizes"
+          ],
+          "source_type": "organiser",
+          "method": "page-read",
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
-      "notes": "Prize catch: cash goes only to teams whose members are US tax residents, so you would get recognition but no money. The page also gives conflicting prize amounts: the FAQ figures are used. 2026 was the first edition, with no 2027 edition announced.",
-      "history": []
+      "notes": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released.",
+      "history": [
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "edition",
+          "old_value": "2026",
+          "new_value": "2027"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "date_status",
+          "old_value": "expected",
+          "new_value": "confirmed"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "registration_opens",
+          "old_value": "2026-01-07",
+          "new_value": "2027-01-04"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "registration_deadline",
+          "old_value": "2026-02-22",
+          "new_value": "2027-02-05"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "case_release",
+          "old_value": "2026-02-23",
+          "new_value": "2027-02-15"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "submission_deadline",
+          "old_value": "2026-03-09",
+          "new_value": "2027-03-01"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "finals",
+          "old_value": "2026-03-27",
+          "new_value": "2027-04-02"
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "notes",
+          "old_value": "Prize catch: cash goes only to teams whose members are US tax residents, so you would get recognition but no money. The page also gives conflicting prize amounts: the FAQ figures are used. 2026 was the first edition, with no 2027 edition announced.",
+          "new_value": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released."
+        },
+        {
+          "timestamp": "2026-12-17T08:09:17+08:00",
+          "field": "status",
+          "old_value": "unconfirmed",
+          "new_value": "not-yet-open"
+        }
+      ]
     },
     {
       "id": "sfyc",
@@ -1173,10 +1298,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1316,10 +1441,10 @@
           ],
           "source_type": "news",
           "method": "search-index",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1379,10 +1504,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1509,10 +1634,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1623,10 +1748,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1678,10 +1803,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1731,10 +1856,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1904,10 +2029,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -2051,7 +2176,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-14"
+          "last_verified": "2026-12-17"
         }
       ],
       "restrictions": [
@@ -2095,7 +2220,7 @@
       "edition": "2027",
       "date_status": "confirmed",
       "official_url": "https://prmia.org/Public/Learning/University-Alliances/2026_PRMIA_Risk_Management_Challenge.aspx",
-      "last_verified": "2026-12-14T08:09:13+08:00",
+      "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-12-07T08:09:21+08:00"
     }
   ]
