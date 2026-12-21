@@ -685,6 +685,60 @@
         }
       ],
       "rejected": []
+    },
+    {
+      "run_time": "2026-12-21T08:04:15+08:00",
+      "records_checked": 35,
+      "searches_run": 10,
+      "new_competitions": [],
+      "fields_changed": [],
+      "fetch_errors": [
+        {
+          "id": "ungptable-b2b",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "pwc-sea-consulting",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "infineon-scc",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "jpm-pb-challenge",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "nus-ccg",
+          "error": "The site refused automated visitors"
+        },
+        {
+          "id": "ungptable-esg",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "iia-internal-audit",
+          "error": "Could not connect: [Errno 104] Connection reset by peer"
+        },
+        {
+          "id": "apecs-vccc",
+          "error": "The site refused automated visitors"
+        },
+        {
+          "id": "ubs-finance-challenge",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "McKinsey students",
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "id": "Oliver Wyman Asia Pacific",
+          "error": "HTTP 404"
+        }
+      ],
+      "rejected": []
     }
   ]
 }

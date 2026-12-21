@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:09:17+08:00",
+  "generated_at": "2026-12-21T08:04:15+08:00",
   "competitions": [
     {
       "id": "accenture-uic",
@@ -70,7 +70,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/4502",
@@ -84,7 +84,7 @@
           "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -193,7 +193,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://brandstorm2026.loreal.com/en",
@@ -207,7 +207,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/03ed196db28a8f6d3d9768eb5f61ac59",
@@ -220,7 +220,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -280,10 +280,10 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -332,10 +332,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -389,10 +389,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -443,10 +443,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -497,10 +497,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -547,7 +547,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/04/10-April-2026-Support-top-teams-from-SGFIN-Singlife-case-competition.pdf",
@@ -558,7 +558,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://sgfin.nus.edu.sg/?p=11796",
@@ -571,7 +571,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -630,10 +630,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -791,7 +791,7 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://www.ntu.edu.sg/cas/programmes/african-challenge-business-case-competition",
@@ -801,10 +801,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -870,7 +870,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/02/27-Feb-2026-CDL-GCNS-updated.pdf",
@@ -883,10 +883,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -980,10 +980,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1037,10 +1037,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1095,10 +1095,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1153,7 +1153,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         },
         {
           "url": "https://bacademics.org/event-registration/b-corp-case-competition-2027/",
@@ -1170,10 +1170,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1298,10 +1298,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1441,10 +1441,10 @@
           ],
           "source_type": "news",
           "method": "search-index",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1504,10 +1504,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1634,10 +1634,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1688,13 +1688,13 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-11-01"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-11-01T23:16:50+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
-      "stale": true,
-      "fetch_error": "NUS CFG refuses automated visitors, so it is checked through web search instead",
+      "stale": false,
+      "fetch_error": null,
       "notes": "The NUS listing says all undergraduates, Masters students and fresh graduates; the women-only rule comes from the programme's name and your brief. NUS CFG blocks automated visits, so this was read through a search index, not the page itself. Open the page once in your browser to confirm.",
       "history": []
     },
@@ -1748,10 +1748,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1803,10 +1803,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1856,10 +1856,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -2034,8 +2034,8 @@
       ],
       "last_verified": "2026-12-17T08:09:17+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
-      "stale": false,
-      "fetch_error": null,
+      "stale": true,
+      "fetch_error": "Could not connect: [Errno 104] Connection reset by peer",
       "notes": "Found during research. The 2026 edition launched on 3 Nov 2025, so a 2027 edition could launch any day now. Finals were after the exams, on 22 May 2026.",
       "history": []
     },
@@ -2176,7 +2176,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-17"
+          "last_verified": "2026-12-21"
         }
       ],
       "restrictions": [
@@ -2220,7 +2220,7 @@
       "edition": "2027",
       "date_status": "confirmed",
       "official_url": "https://prmia.org/Public/Learning/University-Alliances/2026_PRMIA_Risk_Management_Challenge.aspx",
-      "last_verified": "2026-12-17T08:09:17+08:00",
+      "last_verified": "2026-12-21T08:04:15+08:00",
       "first_seen": "2026-12-07T08:09:21+08:00"
     }
   ]
