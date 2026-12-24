@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:04:15+08:00",
+  "generated_at": "2026-12-24T08:03:56+08:00",
   "competitions": [
     {
       "id": "accenture-uic",
@@ -70,7 +70,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/4502",
@@ -84,7 +84,7 @@
           "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -193,7 +193,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://brandstorm2026.loreal.com/en",
@@ -207,7 +207,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/03ed196db28a8f6d3d9768eb5f61ac59",
@@ -220,7 +220,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -280,10 +280,10 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -332,10 +332,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -389,10 +389,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -443,10 +443,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -497,10 +497,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -547,7 +547,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/04/10-April-2026-Support-top-teams-from-SGFIN-Singlife-case-competition.pdf",
@@ -558,7 +558,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://sgfin.nus.edu.sg/?p=11796",
@@ -571,7 +571,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -630,10 +630,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -791,7 +791,7 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://www.ntu.edu.sg/cas/programmes/african-challenge-business-case-competition",
@@ -801,10 +801,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -870,7 +870,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/02/27-Feb-2026-CDL-GCNS-updated.pdf",
@@ -883,10 +883,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -980,10 +980,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1037,10 +1037,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1095,10 +1095,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1153,7 +1153,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         },
         {
           "url": "https://bacademics.org/event-registration/b-corp-case-competition-2027/",
@@ -1170,10 +1170,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1298,10 +1298,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1441,10 +1441,10 @@
           ],
           "source_type": "news",
           "method": "search-index",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1504,10 +1504,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1634,10 +1634,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1748,10 +1748,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1803,10 +1803,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1856,10 +1856,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -2159,24 +2159,18 @@
       "source_urls": [
         {
           "url": "https://prmia.org/Public/Learning/University-Alliances/2026_PRMIA_Risk_Management_Challenge.aspx",
-          "used_for": "2027 edition dates, eligibility, team size, prizes, format",
+          "used_for": "2027 pause announcement",
           "fields": [
             "registration_opens",
             "registration_deadline",
             "case_release",
             "submission_deadline",
             "finals",
-            "eligibility_text",
-            "team_size",
-            "team_rules",
-            "prizes",
-            "format",
-            "edition",
             "description"
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-21"
+          "last_verified": "2026-12-24"
         }
       ],
       "restrictions": [
@@ -2186,41 +2180,113 @@
       "eligibility_detail": null,
       "eligible_for_me": "check",
       "eligibility_reason": "Eligibility is not clearly stated",
-      "registration_opens": "2026-10-15",
-      "registration_deadline": "2027-02-15",
-      "case_release": "2026-12-01",
-      "submission_deadline": "2027-02-21",
-      "finals": "2027-04-17",
-      "sem2_relevance": "in-sem2",
-      "sem2_manual": null,
-      "sem2_manual_reason": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "case_release": null,
+      "submission_deadline": null,
+      "finals": null,
+      "sem2_relevance": "outside-sem2",
+      "sem2_manual": "outside-sem2",
+      "sem2_manual_reason": "The organiser has paused the competition for 2027, so there is no edition running in Semester 2.",
       "organiser_says_open": false,
-      "status": "open",
+      "status": "unconfirmed",
       "stale": false,
       "fetch_error": null,
-      "notes": "Page URL says 2026 but content is the 2027 edition. Registration fee: US$200 per team early bird until about 5-6 Jan 2027, then US$300. Round 2 (Trigger Weekend) is 19-21 Mar 2027. Singapore/Asia eligibility not explicitly addressed; the page says open from anywhere in the world.",
+      "notes": "PRMIA's page says the 2027 competition is paused while it reviews priorities, and it hopes to bring it back in 2028 subject to resources. The 2027 dates and fees previously recorded no longer apply. A third-party listing still shows a Feb 2027 deadline, but the organiser's page takes priority.",
       "history": [
         {
           "timestamp": "2026-12-07T08:09:21+08:00",
           "field": "status",
           "old_value": "unconfirmed",
           "new_value": "open"
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "registration_opens",
+          "old_value": "2026-10-15",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "registration_deadline",
+          "old_value": "2027-02-15",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "case_release",
+          "old_value": "2026-12-01",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "submission_deadline",
+          "old_value": "2027-02-21",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "finals",
+          "old_value": "2027-04-17",
+          "new_value": null
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "date_status",
+          "old_value": "confirmed",
+          "new_value": "unknown"
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "sem2_manual",
+          "old_value": null,
+          "new_value": "outside-sem2"
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "sem2_manual_reason",
+          "old_value": null,
+          "new_value": "The organiser has paused the competition for 2027, so there is no edition running in Semester 2."
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "description",
+          "old_value": "A virtual international risk management case competition for student teams. Teams submit a written analysis, then take part in a live virtual Trigger Weekend, and the top eight present to senior risk leaders in the finals.",
+          "new_value": "A virtual international risk management case competition for student teams, with a written round, a live virtual Trigger Weekend and a finals pitch to senior risk leaders. The organiser has paused it for 2027."
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "notes",
+          "old_value": "Page URL says 2026 but content is the 2027 edition. Registration fee: US$200 per team early bird until about 5-6 Jan 2027, then US$300. Round 2 (Trigger Weekend) is 19-21 Mar 2027. Singapore/Asia eligibility not explicitly addressed; the page says open from anywhere in the world.",
+          "new_value": "PRMIA's page says the 2027 competition is paused while it reviews priorities, and it hopes to bring it back in 2028 subject to resources. The 2027 dates and fees previously recorded no longer apply. A third-party listing still shows a Feb 2027 deadline, but the organiser's page takes priority."
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "status",
+          "old_value": "open",
+          "new_value": "unconfirmed"
+        },
+        {
+          "timestamp": "2026-12-24T08:03:56+08:00",
+          "field": "sem2_relevance",
+          "old_value": "in-sem2",
+          "new_value": "outside-sem2"
         }
       ],
       "id": "prmia-risk-management-challenge",
       "name": "PRMIA Risk Management Challenge",
       "organiser": "PRMIA (Professional Risk Managers' International Association)",
       "category": "insurance/risk",
-      "description": "A virtual international risk management case competition for student teams. Teams submit a written analysis, then take part in a live virtual Trigger Weekend, and the top eight present to senior risk leaders in the finals.",
+      "description": "A virtual international risk management case competition for student teams, with a written round, a live virtual Trigger Weekend and a finals pitch to senior risk leaders. The organiser has paused it for 2027.",
       "format": "fully virtual: written Round 1, Trigger Weekend Round 2, live virtual international finals",
       "team_size": "2-4",
       "team_rules": "One leader registers a team of 2 to 4 members; teams may include students from different universities.",
       "eligibility_text": "Any undergraduate or graduate student enrolled at the time of registration; each member needs a university email address. The page does not mention regional restrictions.",
       "prizes": "Cash awards for the top 2 teams (amounts not stated); PRM designation scholarships for award winners; one-year PRMIA membership for the 8 finalist teams",
       "edition": "2027",
-      "date_status": "confirmed",
+      "date_status": "unknown",
       "official_url": "https://prmia.org/Public/Learning/University-Alliances/2026_PRMIA_Risk_Management_Challenge.aspx",
-      "last_verified": "2026-12-21T08:04:15+08:00",
+      "last_verified": "2026-12-24T08:03:56+08:00",
       "first_seen": "2026-12-07T08:09:21+08:00"
     }
   ]
