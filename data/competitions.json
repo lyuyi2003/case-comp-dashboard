@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T08:03:57+08:00",
+  "generated_at": "2026-12-31T08:04:07+08:00",
   "competitions": [
     {
       "id": "accenture-uic",
@@ -70,7 +70,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/4502",
@@ -84,7 +84,7 @@
           "last_verified": "2026-12-17"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -193,7 +193,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://brandstorm2026.loreal.com/en",
@@ -207,7 +207,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://nus.edu.sg/cfg/events/details/03ed196db28a8f6d3d9768eb5f61ac59",
@@ -220,7 +220,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -280,10 +280,10 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -337,8 +337,8 @@
       ],
       "last_verified": "2026-12-28T08:03:57+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
-      "stale": false,
-      "fetch_error": null,
+      "stale": true,
+      "fetch_error": "HTTP 404",
       "notes": "Sign-ups were promoted around 12 Dec 2025 on Telegram (lead only, so no date is stored). Telegram said it was for students across Singapore, but no official page confirms this. Watch t.me/s/sic_sg for 2027.",
       "history": []
     },
@@ -389,10 +389,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -443,10 +443,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -497,10 +497,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -547,7 +547,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/04/10-April-2026-Support-top-teams-from-SGFIN-Singlife-case-competition.pdf",
@@ -558,7 +558,7 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://sgfin.nus.edu.sg/?p=11796",
@@ -571,7 +571,7 @@
           "last_verified": "2026-11-01"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -630,10 +630,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -791,7 +791,7 @@
           ],
           "source_type": "university",
           "method": "search-index",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://www.ntu.edu.sg/cas/programmes/african-challenge-business-case-competition",
@@ -801,10 +801,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -870,7 +870,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://sustainability.nus.edu.sg/wp-content/uploads/2026/02/27-Feb-2026-CDL-GCNS-updated.pdf",
@@ -883,10 +883,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -980,10 +980,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1037,10 +1037,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1095,10 +1095,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1153,7 +1153,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         },
         {
           "url": "https://bacademics.org/event-registration/b-corp-case-competition-2027/",
@@ -1170,14 +1170,14 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
-      "notes": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released.",
+      "notes": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released. The 2027 page conflicts with itself: the dates table says the case is released on 15 Feb 2027, but the registration note says case directions are emailed on 23 Feb 2027. The table date is kept.",
       "history": [
         {
           "timestamp": "2026-12-17T08:09:17+08:00",
@@ -1232,6 +1232,12 @@
           "field": "status",
           "old_value": "unconfirmed",
           "new_value": "not-yet-open"
+        },
+        {
+          "timestamp": "2026-12-31T08:04:07+08:00",
+          "field": "notes",
+          "old_value": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released.",
+          "new_value": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released. The 2027 page conflicts with itself: the dates table says the case is released on 15 Feb 2027, but the registration note says case directions are emailed on 23 Feb 2027. The table date is kept."
         }
       ]
     },
@@ -1298,10 +1304,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1441,10 +1447,10 @@
           ],
           "source_type": "news",
           "method": "search-index",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1509,8 +1515,8 @@
       ],
       "last_verified": "2026-12-28T08:03:57+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
-      "stale": false,
-      "fetch_error": null,
+      "stale": true,
+      "fetch_error": "NUS CFG refuses automated visitors, so it is checked through web search instead",
       "notes": "Hidden as your brief asked, but note the 2025 edition's regional finals were in January 2026. If you signed up this October, it may fall in Sem 2. No 2026 page was found, so a 2026 edition is unconfirmed. P&G's 2025 page has gone, and its regional page still shows the 2023 edition.",
       "history": [
         {
@@ -1634,10 +1640,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1748,10 +1754,10 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1803,10 +1809,10 @@
           ],
           "source_type": "university",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -1856,10 +1862,10 @@
           ],
           "source_type": "firm",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
       "stale": false,
       "fetch_error": null,
@@ -2145,13 +2151,13 @@
           ],
           "source_type": "firm",
           "method": "search-index",
-          "last_verified": "2026-12-03"
+          "last_verified": "2026-12-31"
         }
       ],
-      "last_verified": "2026-12-03T08:10:22+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-11-01T12:00:00+08:00",
-      "stale": true,
-      "fetch_error": "NUS CFG refuses automated visitors, so it is checked through web search instead",
+      "stale": false,
+      "fetch_error": null,
       "notes": "Found during research. Prizes in Chinese yuan suggest it may be China-focused. The NUS page's event date (31 Mar 2026) matches its sign-up deadline, so one of the two may be wrong. NUS CFG blocks automated visits, so this was read through a search index, not the page itself. Open the page once in your browser to confirm.",
       "history": []
     },
@@ -2170,7 +2176,7 @@
           ],
           "source_type": "organiser",
           "method": "page-read",
-          "last_verified": "2026-12-28"
+          "last_verified": "2026-12-31"
         }
       ],
       "restrictions": [
@@ -2286,7 +2292,7 @@
       "edition": "2027",
       "date_status": "unknown",
       "official_url": "https://prmia.org/Public/Learning/University-Alliances/2026_PRMIA_Risk_Management_Challenge.aspx",
-      "last_verified": "2026-12-28T08:03:57+08:00",
+      "last_verified": "2026-12-31T08:04:07+08:00",
       "first_seen": "2026-12-07T08:09:21+08:00"
     }
   ]

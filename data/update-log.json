@@ -920,6 +920,75 @@
         }
       ],
       "rejected": []
+    },
+    {
+      "run_time": "2026-12-31T08:04:07+08:00",
+      "records_checked": 35,
+      "searches_run": 10,
+      "new_competitions": [],
+      "fields_changed": [
+        {
+          "id": "b-corp-case",
+          "field": "notes",
+          "old_value": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released.",
+          "new_value": "Prize catch: cash goes only to teams whose members are US tax residents, so international teams get recognition but no money. 2027 prize amounts are not announced yet; the 2026 figures (US$500 / US$200 / US$100) were from the earlier edition. Finals are a virtual live pitch at 11 AM US Eastern on 2 April 2027. Individual sign-ups are matched into teams before the case is released. The 2027 page conflicts with itself: the dates table says the case is released on 15 Feb 2027, but the registration note says case directions are emailed on 23 Feb 2027. The table date is kept."
+        }
+      ],
+      "fetch_errors": [
+        {
+          "id": "smu-sic-case",
+          "error": "HTTP 404"
+        },
+        {
+          "id": "ungptable-b2b",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "pwc-sea-consulting",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "infineon-scc",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "pg-peakathon",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "jpm-pb-challenge",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "nus-ccg",
+          "error": "The site refused automated visitors"
+        },
+        {
+          "id": "ungptable-esg",
+          "error": "NUS CFG refuses automated visitors, so it is checked through web search instead"
+        },
+        {
+          "id": "iia-internal-audit",
+          "error": "Could not connect: [Errno 104] Connection reset by peer"
+        },
+        {
+          "id": "apecs-vccc",
+          "error": "The site refused automated visitors"
+        },
+        {
+          "id": "SUTD events",
+          "error": "HTTP 404"
+        },
+        {
+          "id": "McKinsey students",
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "id": "Oliver Wyman Asia Pacific",
+          "error": "HTTP 404"
+        }
+      ],
+      "rejected": []
     }
   ]
 }
